@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "DPB 24 Digital Price Board",
+  "short_name": "DPB 24",
+  "description": "Digital price board and product manager for retail stores.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f8f7",
+  "theme_color": "#003629",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
